@@ -36,11 +36,11 @@
 - `attribute(input, target: number, disabled?): Float32Array` berisi 64 nilai
 - `neuronKey(layer: number, index: number): string`
 
-- [ ] Latih model dan simpan akurasi, contoh, serta vektor paritas
-- [ ] Uji: hasil TypeScript sama dengan Python dengan selisih di bawah 0,01
-- [ ] Uji: neuron mati bernilai 0; semua neuron mati tetap menghasilkan jumlah probabilitas 1
-- [ ] Uji: jumlah atribusi ditambah bias mendekati logit
-- [ ] Commit
+- [x] Latih model dan simpan akurasi, contoh, serta vektor paritas
+- [x] Uji: hasil TypeScript sama dengan Python dengan selisih di bawah 0,01
+- [x] Uji: neuron mati bernilai 0; semua neuron mati tetap menghasilkan jumlah probabilitas 1
+- [x] Uji: jumlah atribusi ditambah bias mendekati logit
+- [x] Commit
 
 ### Task 2: Goresan ke grid
 
@@ -48,11 +48,11 @@
 
 **Produces:** `strokesToGrid(strokes: Point[][]): Float32Array | null`, 64 nilai 0 sampai 16
 
-- [ ] Uji: kosong menghasilkan `null`; satu titik tidak menghasilkan NaN
-- [ ] Uji: hasil sama walau gambar digeser atau dikecilkan
-- [ ] Uji: garis tegak hanya mengisi kolom tengah
-- [ ] Uji: minimal 9 dari 10 angka dari goresan buatan dikenali
-- [ ] Commit
+- [x] Uji: kosong menghasilkan `null`; satu titik tidak menghasilkan NaN
+- [x] Uji: hasil sama walau gambar digeser atau dikecilkan
+- [x] Uji: garis tegak hanya mengisi kolom tengah
+- [x] Uji: minimal 9 dari 10 angka dari goresan buatan dikenali
+- [x] Commit
 
 ### Task 3: State, tata letak, dan perambatan
 
@@ -63,9 +63,9 @@
 - `NODES: NodeInfo[]` (122), `EDGES` (2.720), `nodeId(layer, index)`
 - `Propagation.push(a, now)`, `Propagation.step(now, dt): boolean`
 
-- [ ] Uji: 122 node, 2.720 koneksi, posisi unik
-- [ ] Uji: lapisan terakhir baru berubah setelah jeda, termasuk saat `push` dipanggil terus
-- [ ] Commit
+- [x] Uji: 122 node, 2.720 koneksi, posisi unik
+- [x] Uji: lapisan terakhir baru berubah setelah jeda, termasuk saat `push` dipanggil terus
+- [x] Commit
 
 ### Task 4: Scene 3D
 
@@ -73,22 +73,22 @@
 
 **Consumes:** Task 1 sampai 3. **Produces:** `Stage.create(canvas, store): Stage | null`, `stage.setJourney(progress)`, `stage.setTheme(dark)`
 
-- [ ] Node, koneksi, partikel aliran, partikel sekitar, dan label angka
-- [ ] Pemilihan node di ruang layar
-- [ ] Build lolos, konsol tanpa error shader
-- [ ] Commit
+- [x] Node, koneksi, partikel aliran, partikel sekitar, dan label angka
+- [x] Pemilihan node di ruang layar
+- [x] Build lolos, konsol tanpa error shader
+- [x] Commit
 
 ### Task 5: Halaman dan interaksi
 
 **Files:** `index.html`, `src/main.ts`, `src/ui/*.ts`, `src/styles.css`
 
-- [ ] Kanvas gambar, contoh, prediksi, pemeriksa, bab, kemampuan, jeda
-- [ ] Periksa di browser: 375, 768, 1024, 1440 px; keyboard; reduced motion; tanpa WebGL
-- [ ] Commit
+- [x] Kanvas gambar, contoh, prediksi, pemeriksa, bab, kemampuan, jeda
+- [x] Periksa di browser: 375, 768, 1024, 1440 px; keyboard; reduced motion; tanpa WebGL
+- [x] Commit
 
 ### Task 6: Publikasi
 
-- [ ] `npm test` dan `npm run build` lolos
-- [ ] README dengan tangkapan layar
-- [ ] Repo publik `NEURAL`, push `main`
-- [ ] Graphify lokal, pastikan tidak ikut ter-commit
+- [x] `npm test` dan `npm run build` lolos
+- [x] README dengan tangkapan layar
+- [x] Repo publik `NEURAL`, push `main`
+- [x] Graphify lokal, pastikan tidak ikut ter-commit

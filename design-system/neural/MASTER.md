@@ -70,9 +70,9 @@ Sudut: 4 px untuk piksel dan kanvas, pil penuh untuk tombol. Tidak ada bayangan 
 
 ## Pemeriksaan sebelum selesai
 
-- [ ] Kontras teks 4,5:1 di kedua tema
-- [ ] Fokus keyboard terlihat
-- [ ] Target sentuh 44 px
-- [ ] Gerakan bisa dijeda dan mengikuti `prefers-reduced-motion`
-- [ ] 375, 768, 1024, 1440 px tanpa scroll horizontal
-- [ ] Ikon memakai SVG, bukan emoji
+- [x] Kontras teks 4,5:1 di kedua tema
+- [x] Fokus keyboard terlihat
+- [x] Target sentuh 44 px
+- [x] Gerakan bisa dijeda dan mengikuti `prefers-reduced-motion`
+- [x] 375, 768, 1024, 1440 px tanpa scroll horizontal
+- [x] Ikon memakai SVG, bukan emoji
