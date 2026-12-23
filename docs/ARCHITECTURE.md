@@ -30,6 +30,7 @@ training/train.py ──> src/model/weights.json
 - **Dua tema dengan satu shader.** Warna keluaran memakai alpha premultiplied. Di tema gelap cahaya ditambahkan, di tema terang warna menutup latar.
 - **Pemilihan node di ruang layar.** Dengan 122 node, mencari proyeksi terdekat lebih murah daripada raycast dan lebih ramah sentuhan.
 - **Perambatan memakai riwayat.** Lapisan ke-n menampilkan hasil dari beberapa saat sebelumnya, sehingga menggambar terus-menerus tetap terlihat mengalir.
+- **Tanpa MSAA.** Ribuan garis tipis dengan MSAA 4x memakan sekitar 80 ms per frame di Intel UHD. Garis sudah punya tepi halus dari shader, jadi MSAA dimatikan dan node dihaluskan lewat pixel ratio minimal 1,5. Empat dari lima koneksi yang hampir tidak terlihat juga tidak digambar, kecuali saat nodenya disorot.
 - **Scroll asli.** ScrollTrigger hanya membaca posisi. Scroll tidak dibajak.
 
 ## Saat ada yang gagal
