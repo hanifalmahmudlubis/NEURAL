@@ -10,7 +10,7 @@ NEURAL, Cara kerja, Kemampuan, Hubungi kami
 
 - Judul: **Lihat cara AI mengambil keputusan.**
 - Teks: Gambar sebuah angka. Jaringan di halaman ini akan menebaknya, dan kamu bisa melihat setiap neuron yang ikut memutuskan.
-- Kanvas: Gambar angka di sini / Hapus / Coba contoh
+- Kanvas: Gambar angka di sini / Hapus / Contoh lain
 - Tombol: Masuk ke dalam jaringan
 
 ## Bab
